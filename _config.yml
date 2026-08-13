@@ -1,174 +1,171 @@
-# The Site Configuration
+# 站点全局配置
 
-# Import the theme
+# 导入主题
 theme: jekyll-theme-chirpy
 
-# The language of the webpage › http://www.lingoes.net/en/translator/langcode.htm
-# If it has the same name as one of the files in folder `_data/locales`, the layout language will also be changed,
-# otherwise, the layout language will use the default value of 'en'.
-lang: en
+# 网页界面语言设置 › 语言代码查询地址：http://www.lingoes.net/en/translator/langcode.htm
+# 若填写的语言标识与 _data/locales 目录内的语言文件同名，网站界面文字会自动切换为对应语言
+# 无匹配语言文件时，界面默认使用英文 en
+lang: zh-CN
 
-# Change to your timezone › https://zones.arilyn.cc
-timezone:
+# 设置时区 › 时区查询地址：https://zones.arilyn.cc
+timezone: Asia/Shanghai
 
-# jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
+# jekyll-seo-tag 搜索引擎优化插件配置 › 官方文档：https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Chirpy # the main title
+title: NXTSL-Blog # 网站主标题
 
-tagline: A text-focused Jekyll theme # it will display as the subtitle
+tagline: 你好，世界！ # 网站副标题，展示在标题下方
 
-description: >- # used by seo meta and the atom feed
-  A minimal, responsive and feature-rich Jekyll theme for technical writing.
+description: >- # 用于搜索引擎摘要、文章订阅源展示
+  NXTSL的个人博客
 
-# Fill in the protocol & hostname for your site.
-# E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: ""
+# 填写网站协议与域名
+# 示例：'https://用户名.github.io'，末尾不要添加斜杠 /
+url: "https://nxtsl.github.io"
 
 github:
-  username: github_username # change to your GitHub username
+  username: NXTSL # 修改为你的 GitHub 用户名
 
-twitter:
-  username: twitter_username # change to your Twitter username
+#twitter:
+#  username: twitter_username # 修改为你的推特账号名
 
 social:
-  # Change to your full name.
-  # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: your_full_name
-  email: example@domain.com # change to your email address
-  fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
+  # 填写你的完整昵称
+  # 该名称会作为文章默认作者、页脚版权所有者展示
+  name: NXTSL
+  email: 1416585676@qq.com # 修改为你的邮箱地址
+  fediverse_handle: # 填写联邦宇宙账号，示例格式："@用户名@域名.com"
   links:
-    # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
-    # Uncomment below to add more social links
+    # 列表第一条链接将作为版权所有者的主页链接
+    - https://space.bilibili.com/1505278081
+    - https://github.com/NXTSL # 修改为你的 GitHub 主页链接
+    # 取消下方注释可添加更多社交平台链接
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
 
-# Site Verification Settings
+# 站点所有权验证配置（各大搜索引擎站长平台）
 webmaster_verifications:
-  google: # fill in your Google verification code
-  bing: # fill in your Bing verification code
-  alexa: # fill in your Alexa verification code
-  yandex: # fill in your Yandex verification code
-  baidu: # fill in your Baidu verification code
-  facebook: # fill in your Facebook verification code
+  google: # 填写谷歌站点验证代码
+  bing: # 填写必应站点验证代码
+  alexa: # 填写Alexa验证代码
+  yandex: # 填写Yandex验证代码
+  baidu: # 填写百度站点验证代码
+  facebook: # 填写Facebook站点验证代码
 
 # ↑ --------------------------
-# The end of `jekyll-seo-tag` settings
+# jekyll-seo-tag 插件配置区块结束
 
-# Web Analytics Settings
+# 网站访问统计配置
 analytics:
   google:
-    id: # fill in your Google Analytics ID
+    id: # 填写谷歌统计跟踪ID
   goatcounter:
-    id: # fill in your GoatCounter ID
+    id: # 填写GoatCounter统计ID
   umami:
-    id: # fill in your Umami ID
-    domain: # fill in your Umami domain
+    id: # 填写Umami站点ID
+    domain: # 填写Umami部署域名
   matomo:
-    id: # fill in your Matomo ID
-    domain: # fill in your Matomo domain
+    id: # 填写Matomo站点ID
+    domain: # 填写Matomo部署域名
   cloudflare:
-    id: # fill in your Cloudflare Web Analytics token
+    id: # 填写Cloudflare网页统计令牌
   fathom:
-    id: # fill in your Fathom Site ID
+    id: # 填写Fathom站点ID
 
-# Page views settings
+# 文章阅读量统计设置
 pageviews:
-  provider: # now only supports 'goatcounter'
+  provider: # 当前仅支持 goatcounter 统计工具
 
-# Prefer color scheme setting.
+# 网站默认配色方案设置
 #
-# Note: Keep empty will follow the system prefer color by default,
-# and there will be a toggle to switch the theme between dark and light
-# on the bottom left of the sidebar.
+# 说明：留空则默认跟随系统深浅模式，侧边栏左下角会出现手动切换深浅色的按钮
 #
-# Available options:
+# 可选参数：
 #
-#     light — Use the light color scheme
-#     dark — Use the dark color scheme
+#     light — 默认使用浅色界面
+#     dark — 默认使用深色界面
 #
 theme_mode: # [light | dark]
 
-# The CDN endpoint for media resources.
-# Notice that once it is assigned, the CDN url
-# will be added to all media resources (site avatar, posts' images, audio and video files) paths starting with '/'
+# 静态资源CDN加速地址
+# 一旦填写此地址，全站头像、文章图片、音视频等以 '/' 开头的资源路径会自动拼接该CDN地址
 #
-# e.g. 'https://cdn.com'
+# 示例：'https://cdn.com'
 cdn:
 
-# the avatar on sidebar, support local or CORS resources
-avatar:
+# 侧边栏头像，支持本地图片路径或跨域图片链接
+avatar: 786906480eff6867406b245ef2875d93.jpg
 
-# The URL of the site-wide social preview image used in SEO `og:image` meta tag.
-# It can be overridden by a customized `page.image` in front matter.
-social_preview_image: # string, local or CORS resources
+# 全站统一社交分享预览图，用于搜索引擎og:image标签
+# 单篇文章可在文章头部配置 image 参数单独覆盖此全局图片
+social_preview_image: 786906480eff6867406b245ef2875d93.jpg # 字符串，填写本地路径或网络图片链接
 
-# boolean type, the global switch for TOC in posts.
+# 布尔值，全局文章目录总开关，控制所有文章是否显示右侧目录
 toc: true
 
 actions:
-  # Display "Edit this post" action on each post page to encourage contributions.
+  # 控制文章页面是否显示「编辑此文」按钮，方便他人提交修改建议
   edit_post:
-    enabled: false # set to true to display the "Edit this post" action.
-    url: "" # repository base URL, e.g. https://github.com/cotes2020/jekyll-theme-chirpy/edit/master
-    # Use dynamic or static URL for the edit link.
-    # If `static_url` is false, the post's path will be appended to the `url` above as the final edit link.
-    # Set to true if the URL should remain unchanged, which means each post will share the same edit link.
+    enabled: false # 设置为 true 即可显示编辑按钮
+    url: "" # 代码仓库基础地址，示例：https://github.com/cotes2020/jekyll-theme-chirpy/edit/master
+    # 编辑链接动态/静态模式切换
+    # 若 static_url 为 false，会自动在上方url后拼接当前文章路径生成完整编辑地址
+    # 设为 true 则所有文章共用同一个固定编辑链接
     static_url: false # [ true | false ]
 
 comments:
-  # Global switch for the post-comment system. Keeping it empty means disabled.
-  provider: # [disqus | utterances | giscus]
-  # The provider options are as follows:
+  # 全局评论系统总开关，留空代表关闭评论功能
+  provider: # 可选：[disqus | utterances | giscus]
+  # 各评论系统配套参数配置如下：
   disqus:
-    shortname: # fill with the Disqus shortname. › https://help.disqus.com/en/articles/1717111-what-s-a-shortname
-  # utterances settings › https://utteranc.es/
+    shortname: # 填写Disqus站点标识 › 教程：https://help.disqus.com/en/articles/1717111-what-s-a-shortname
+  # utterances 评论系统配置文档 › https://utteranc.es/
   utterances:
-    repo: # <gh-username>/<repo>
-    issue_term: # < url | pathname | title | ...>
-  # Giscus options › https://giscus.app
+    repo: # <GitHub用户名>/<仓库名称>
+    issue_term: # 文章与GitHub Issue的关联规则（url / pathname / title 等）
+  # Giscus 评论系统配置文档 › https://giscus.app
   giscus:
-    repo: # <gh-username>/<repo>
+    repo: # <GitHub用户名>/<仓库名称>
     repo_id:
     category:
     category_id:
-    mapping: # optional, default to 'pathname'
-    strict: # optional, default to '0'
-    input_position: # optional, default to 'bottom'
-    lang: # optional, default to the value of `site.lang`
-    reactions_enabled: # optional, default to the value of `1`
+    mapping: # 可选参数，默认值 pathname
+    strict: # 可选参数，默认值 0
+    input_position: # 评论框位置，默认 bottom（底部）
+    lang: # 评论区语言，默认读取站点 lang 配置
+    reactions_enabled: # 文章点赞表情开关，默认开启 1
 
-# Self-hosted static assets, optional › https://github.com/cotes2020/chirpy-static-assets
+# 自托管静态资源（可选功能）› 配套项目地址：https://github.com/cotes2020/chirpy-static-assets
 assets:
   self_host:
-    enabled: # boolean, keep empty means false
-    # specify the Jekyll environment, empty means both
-    # only works if `assets.self_host.enabled` is 'true'
+    enabled: # 布尔值，留空默认 false（关闭）
+    # 指定配置生效的Jekyll环境，留空则开发、生产环境均生效
+    # 仅当 assets.self_host.enabled 为 true 时该配置生效
     env: # [development | production]
 
 pwa:
-  enabled: true # The option for PWA feature (installable)
+  enabled: false # 渐进式网页应用开关（开启后可安装到设备桌面）
   cache:
-    enabled: true # The option for PWA offline cache
-    # Paths defined here will be excluded from the PWA cache.
-    # Usually its value is the `baseurl` of another website that
-    # shares the same domain name as the current website.
+    enabled: true # PWA离线缓存功能开关
+    # 填写在此处的路径不会被PWA离线缓存
+    # 多用于同域名下存在多个站点时做隔离，示例如下
     deny_paths:
-      # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
+      # - "/example"  # 所有匹配 <站点域名>/example/* 的页面都不会被缓存
 
+# 首页分页配置，每页展示10篇文章
 paginate: 10
 
-# The base URL of your site
+# 网站二级子路径，绝大多数个人博客留空即可
 baseurl: ""
 
-# ------------ The following options are not recommended to be modified ------------------
+# ------------ 以下配置不建议普通用户随意修改 ------------------
 
 kramdown:
   footnote_backlink: "&#8617;&#xfe0e;"
   syntax_highlighter: rouge
-  syntax_highlighter_opts: # Rouge Options › https://github.com/jneen/rouge#full-options
+  syntax_highlighter_opts: # Rouge代码高亮配置 › https://github.com/jneen/rouge#full-options
     css_class: highlight
     # default_lang: console
     span:
@@ -184,14 +181,13 @@ collections:
 
 defaults:
   - scope:
-      path: "" # An empty string here means all files in the project
+      path: "" # 空字符串代表项目内全部文件
       type: posts
     values:
       layout: post
-      comments: true # Enable comments in posts.
-      toc: true # Display TOC column in posts.
-      # DO NOT modify the following parameter unless you are confident enough
-      # to update the code of all other post links in this project.
+      comments: true # 文章默认开启评论功能
+      toc: true # 文章默认展示右侧目录
+      # 除非你清楚如何同步修改全站文章链接，否则请勿修改此项
       permalink: /posts/:title/
   - scope:
       path: _drafts
@@ -199,7 +195,7 @@ defaults:
       comments: false
   - scope:
       path: ""
-      type: tabs # see `site.collections`
+      type: tabs # 对应上方 collections.tabs 配置
     values:
       layout: page
       permalink: /:title/
