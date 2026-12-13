@@ -11,7 +11,7 @@ lang: zh-CN
 # 设置时区 › 时区查询地址：https://zones.arilyn.cc
 timezone: Asia/Shanghai
 
-# jekyll-seo-tag 搜索引擎优化插件配置 › 官方文档：https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
+# jekyll-seo-tag 搜索引擎优化插件配置 › 官方文档：https://jekyll.github.io/jekyll-seo-tag/
 # ↓ --------------------------
 
 title: NXTSL-Blog # 网站主标题
@@ -140,7 +140,7 @@ comments:
 # 自托管静态资源（可选功能）› 配套项目地址：https://github.com/cotes2020/chirpy-static-assets
 assets:
   self_host:
-    enabled: # 布尔值，留空默认 false（关闭）
+    enabled: true
     # 指定配置生效的Jekyll环境，留空则开发、生产环境均生效
     # 仅当 assets.self_host.enabled 为 true 时该配置生效
     env: # [development | production]
@@ -194,7 +194,7 @@ defaults:
     values:
       comments: false
   - scope:
-      path: ""
+      path: "" # 空字符串代表项目内全部文件
       type: tabs # 对应上方 collections.tabs 配置
     values:
       layout: page
