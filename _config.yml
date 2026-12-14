@@ -35,7 +35,7 @@ social:
   # 填写你的完整昵称
   # 该名称会作为文章默认作者、页脚版权所有者展示
   name: NXTSL
-  email: 1416585676@qq.com # 修改为你的邮箱地址
+  email: 133476409+NXTSL@users.noreply.github.com # GitHub noreply 邮箱，避免公开 QQ 邮箱被爬虫收集
   fediverse_handle: # 填写联邦宇宙账号，示例格式："@用户名@域名.com"
   links:
     # 列表第一条链接将作为版权所有者的主页链接
